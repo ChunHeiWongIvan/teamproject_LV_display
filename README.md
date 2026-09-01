@@ -1,8 +1,10 @@
 # Formula Student EV Battery Charger
 
-A fourth-year MEng team project at the University of Manchester developing a wide-range Li-ion battery charger for a Formula Student electric vehicle.
+A fourth-year MEng team project at the University of Manchester developing a wide-range Li-ion battery charger for a Formula Student electric vehicle. The charger was designed for a 200–600 V DC battery output from a 230 V AC supply, with galvanic isolation and CC/CV charging. 
 
-The charger was designed for a 200–600 V DC battery output from a 230 V AC supply, with galvanic isolation and CC/CV charging. My work focused on the low-voltage control and Human-Machine Interface (HMI) system, including embedded firmware, communications, touchscreen GUI development, and PCB design.
+We also made a promotional video for it! Check it out [here.](https://youtu.be/2YaHZw0y_pA)
+
+My work focused on the low-voltage control and Human-Machine Interface (HMI) system, including embedded firmware, communications, touchscreen GUI development, and PCB design.
 
 ## Low-Voltage Control & HMI
 
